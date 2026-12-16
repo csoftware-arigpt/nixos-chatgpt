@@ -6,8 +6,8 @@ OpenAI**. The application is downloaded exclusively from OpenAI's official
 
 ![ChatGPT desktop application running on NixOS](assets/chatgpt-nixos.png)
 
-Current packaged version: `26.1212.41730`.
-Last package update: `2026-12-16T06:35:45Z`.
+Current packaged version: `26.1212.42035`.
+Last package update: `2026-12-16T17:59:37Z`.
 
 ## Install and run with one command
 
